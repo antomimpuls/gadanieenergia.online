@@ -11,8 +11,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>
 const SITE_SETTINGS = {
-  'phoneNumber': '+79933010375',
-  'psychicName': 'Ангелина Николаевна',
+  'phoneNumber': '+79036728688',
+  'psychicName': 'Нина',
   'city': 'Москва (район Таганский)',
   'address': 'г. Москва, ул. Верхняя Радищевская, д. 15/2, кабинет 12',
   'enableRedirect': false,
@@ -20,8 +20,8 @@ const SITE_SETTINGS = {
   'redirectDelaySeconds': 15,
   'siteUrl': 'https://privorot-babochka.ru/',
   'whatsappMessage': 'Здравствуйте, хочу обратиться к вам за помощью.',
-  'telegramEnabled': 1,
-  'telegramNickname': 'Angelinagadanie',
+  'telegramEnabled': true,
+  'telegramNickname': 'NineMag7771',
   'yandexMetrikaId': '113081291',
   'psychicImageURL': 'https://gadanieenergia.online/photo-aa6a3b94c64a42a1864fabd1ba3ed264.jpg',
   'workingHours': 'ежедневно 08:00-22:00',
@@ -30,16 +30,16 @@ const SITE_SETTINGS = {
   'maxEnabled': false,
   'maxUrl': ""
 };
-const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Ангелина Николаевна';
+const PSYCHIC_NAME=SITE_SETTINGS.psychicName||'Нина';
 const PHONE_DIGITS=(SITE_SETTINGS.phoneNumber||'').replace(/\D/g,'');
 const WHATSAPP_MESSAGE=PSYCHIC_NAME ? `Здравствуйте, ${PSYCHIC_NAME}! Хочу обратиться к вам за помощью.` : 'Здравствуйте, хочу обратиться к вам за помощью.';
 const ENCODED_MESSAGE=encodeURIComponent(WHATSAPP_MESSAGE);
-const WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}?text=${ENCODED_MESSAGE}`:'';
-const FALLBACK_WA_URL=PHONE_DIGITS?`https://wa.me/${PHONE_DIGITS}`:'https://wa.me/79172183856';
+const WA_URL="https://wa.me/79036728688?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B8%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
+const FALLBACK_WA_URL="https://wa.me/79036728688?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B8%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 const TARGET_WA_URL=WA_URL||FALLBACK_WA_URL;
 const TELEGRAM_ENABLED=Number(SITE_SETTINGS.telegramEnabled||0)===1;
 const TELEGRAM_NICKNAME=(SITE_SETTINGS.telegramNickname||'').replace(/^@+/,'');
-const TELEGRAM_URL=TELEGRAM_ENABLED&&TELEGRAM_NICKNAME?`https://t.me/${TELEGRAM_NICKNAME}?text=${ENCODED_MESSAGE}`:'';
+const TELEGRAM_URL="https://t.me/NineMag7771?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B8%D0%BD%D0%B0%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D0%B2%D0%B0%D0%BC%20%D0%B7%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E.";
 
 const SITE_STATS_TRACKER_CONFIG = {
     projectUrl: "https://stats.vulkanblok.ru",
@@ -1041,12 +1041,13 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
  body .sticky-messengers.sticky-messengers:not(.is-open)>.btn:is(.btn-wa,.btn-tg){padding-inline:6px!important;gap:4px!important}
 }
 </style>
+<!-- grp-62f05868c4 063eaba1173b -->
 </head>
 <body>
 
 <div class="sticky-messengers" id="stickyMessengers">
-<a data-msg-url="https://wa.me/79172183856" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
-<a data-msg-url="https://t.me/anna_more_magic" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
+<a data-msg-url="https://wa.me/79036728688" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
+<a data-msg-url="https://t.me/NineMag7771" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
 </div>
 
 <section class="hero">
@@ -1064,8 +1065,8 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 <div class="trust-item"><span style="font-size:1.5rem">📱</span><span style="font-size:0.85rem;font-weight:600">Поддержка 24/7</span></div>
         </div>
         <div class="hero-cta">
-        <a data-msg-url="https://wa.me/79172183856" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
-        <a data-msg-url="https://t.me/anna_more_magic" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
+        <a data-msg-url="https://wa.me/79036728688" class="btn btn-wa" target="_blank" rel="noopener" data-wa="true">Написать в WhatsApp</a>
+        <a data-msg-url="https://t.me/NineMag7771" class="btn btn-tg" target="_blank" rel="noopener" data-telegram="true">Написать в Telegram</a>
         </div>
         </div>
         <div>
@@ -1212,7 +1213,7 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 <div class="testimonial-header">
 <div class="avatar">Е</div>
 <div>
-<h4 style="margin:0 0 5px">Ангелина Николаевна, 32 года, Екатеринбург</h4>
+<h4 style="margin:0 0 5px">Нина, 32 года, Екатеринбург</h4>
 <div class="stars">★★★★★</div>
 </div>
 </div>
@@ -1463,7 +1464,7 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
         <p>ОГРНИП: 325774600019856</p>
         <p>ИНН: 773401256734</p>
         <p>Адрес: 123112, г. Москва, Пресненская наб., д. 8, офис 1205</p>
-        <p>Телефон: +7 (917) 218-38-56</p>
+        <p>Телефон: +7 (903) 672-86-88</p>
         <p>Email: info@gadanieenergia.online</p>
         </div>
         <p style="font-size:0.9rem;color:#92bbc4;font-style:italic;margin-bottom:30px">Дата последнего обновления: 31 октября 2025 года</p>
@@ -1498,7 +1499,7 @@ body .contact-list a:is(#contactWa,#contactTg,#contactMax,#contactPhone,#contact
 <p>Пишите на контактный email, указанный ниже.</p>
         <h2>8. Контактная информация</h2>
         <div class="company-info">
-        <p>Телефон: <a href="tel:+7 (917) 218-38-56" style="color:#2cc4c5;text-decoration:none">+7 (917) 218-38-56</a></p>
+        <p>Телефон: <a href="tel:+79036728688" style="color:#2cc4c5;text-decoration:none">+7 (903) 672-86-88</a></p>
         <p>Email: <a href="mailto:info@gadanieenergia.online" style="color:#2cc4c5;text-decoration:none">info@gadanieenergia.online</a></p>
         <p>Сайт: <a href="https://gadanieenergia.online/" style="color:#2cc4c5;text-decoration:none" target="_blank">https://gadanieenergia.online</a></p>
         </div>
@@ -1775,7 +1776,7 @@ function replaceNamePlaceholders(name){
 }
 
 function setImagesAndTexts(){
-    const psychicName = SETTINGS.psychicName || 'Ангелина Николаевна';
+    const psychicName = SETTINGS.psychicName || 'Нина';
     replaceNamePlaceholders(psychicName);
     const ogDescription = document.querySelector('meta[property="og:description"]');
     if (ogDescription && ogDescription.content && psychicName) {
